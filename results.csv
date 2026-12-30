@@ -1,0 +1,41 @@
+run_id,outcome,decision,minute,reason
+R01,good,go on,,
+R02,good,go on,,
+R03,good,go on,,
+R04,bad,stop,4,5xx on /v1/playback
+R05,good,go on,,
+R06,good,go on,,
+R07,good,go on,,
+R08,bad,go on,,
+R09,good,go on,,
+R10,good,go on,,
+R11,good,go on,,
+R12,bad,stop,7,4xx on /v1/auth/refresh
+R13,good,go on,,
+R14,good,go on,,
+R15,good,go on,,
+R16,good,go on,,
+R17,bad,stop,3,5xx on all routes
+R18,good,go on,,
+R19,good,go on,,
+R20,good,go on,,
+R21,good,go on,,
+R22,bad,stop,4,slow on /v1/search
+R23,good,go on,,
+R24,good,go on,,
+R25,good,go on,,
+R26,bad,stop,7,5xx on /v1/playback
+R27,good,go on,,
+R28,good,go on,,
+R29,good,go on,,
+R30,bad,stop,7,5xx on all routes
+R31,good,go on,,
+R32,good,go on,,
+R33,bad,stop,4,slow on /v1/search
+R34,good,go on,,
+R35,good,go on,,
+R36,good,go on,,
+R37,bad,stop,7,5xx on /v1/upload
+R38,good,go on,,
+R39,bad,stop,2,5xx on all routes
+R40,good,go on,,
